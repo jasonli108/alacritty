@@ -1,0 +1,30 @@
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[window]
+opacity = 1.0
+
+# Set dimensions in terminal cells (not pixels)
+dimensions = { columns = 180, lines = 120 }
+
+# Start in a normal window (not fullscreen or maximized)
+startup_mode = "Windowed"
+# startup_mode = "fullscreen"
+
+# Attempt to position window at top-left corner (only works on X11)
+position = { x = 0, y = 0 }
+
+# Show title bar and borders
+# decorations = "full"
+decorations = "none"
+
+[terminal]
+
+[terminal.shell]
+program = "/home/yuheng108/.config/alacritty/alacritty_tmux_unique.fish"
+
+[font]
+#normal = { family = "Fira Code", style = "Regular" }
+normal = { family = "Ubuntu Mono", style = "Regular" }
+size = 8.0
